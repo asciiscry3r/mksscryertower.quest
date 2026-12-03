@@ -146,7 +146,7 @@ net.ipv4.conf.default.accept_source_route&lt;span class="o"&gt;=&lt;/span&gt;&lt
 net.ipv6.conf.all.accept_source_route&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;0&lt;/span&gt;
 net.ipv6.conf.default.accept_source_route&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;0&lt;/span&gt;
 
-&lt;span class="c1"&gt;# Don&amp;#39;t relay bootp&lt;/span&gt;
+&lt;span class="c1"&gt;# Don't relay bootp&lt;/span&gt;
 net.ipv4.conf.all.bootp_relay&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;0&lt;/span&gt;
 
 &lt;span class="c1"&gt;# Disable proxy ARP&lt;/span&gt;
@@ -173,7 +173,7 @@ net.ipv4.icmp_echo_ignore_broadcasts&lt;span class="o"&gt;=&lt;/span&gt;&lt;span
 net.ipv4.route.flush&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt;
 net.ipv6.route.flush&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt;
 
-&lt;span class="c1"&gt;# IPv6 addresses are generated from your computer&amp;#39;s MAC address, making your IPv6 address unique and tied directly to your computer. Privacy extensions generate a random IPv6 address to mitigate this form of tracking. Note that these steps are unnecessary if you have spoofed your MAC address or have disabled IPv6.&lt;/span&gt;
+&lt;span class="c1"&gt;# IPv6 addresses are generated from your computer's MAC address, making your IPv6 address unique and tied directly to your computer. Privacy extensions generate a random IPv6 address to mitigate this form of tracking. Note that these steps are unnecessary if you have spoofed your MAC address or have disabled IPv6.&lt;/span&gt;
 net.ipv6.conf.all.use_tempaddr&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;2&lt;/span&gt;
 net.ipv6.conf.default.use_tempaddr&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;2&lt;/span&gt;
 
@@ -224,7 +224,7 @@ UMASK&lt;span class="w"&gt;                &lt;/span&gt;&lt;span class="m"&gt;02
 &lt;span class="c1"&gt;# Path to a script to execute when stopping the display server&lt;/span&gt;
 &lt;span class="nv"&gt;DisplayStopCommand&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;/usr/share/sddm/scripts/Xstop
 
-&lt;span class="c1"&gt;# Enable Qt&amp;#39;s automatic high-DPI scaling&lt;/span&gt;
+&lt;span class="c1"&gt;# Enable Qt's automatic high-DPI scaling&lt;/span&gt;
 &lt;span class="nv"&gt;EnableHiDPI&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="nb"&gt;false&lt;/span&gt;
 
 &lt;span class="c1"&gt;# The lowest virtual terminal number that will be used.&lt;/span&gt;

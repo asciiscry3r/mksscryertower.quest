@@ -34,9 +34,9 @@ And back of this all:
 Pages
 =====
 
-`Series: Human rights in Ukraine <{filename}/category/Human_rights_in_Ukraine.rst>`_
-
 `Curriculum Vitae <{filename}/category/Curriculum_Vitae_of_Klimenko_Maxim_Sergievich.rst>`_
+
+`Power grid signal filtering <{filename}/category/Power_grid_signal_filtering.rst>`_
 
 `Home local network <{filename}/category/Home_local_network.rst>`_
 
@@ -65,6 +65,8 @@ Pages
 `Dao of infosec <{filename}/category/Dao_of_infosec.rst>`_
 
 `Dao of programming <{filename}/category/Dao_of_programming.rst>`_
+
+`Series: Human rights in Ukraine <{filename}/category/Human_rights_in_Ukraine.rst>`_
 
 `About <{filename}/category/About.rst>`_
 
