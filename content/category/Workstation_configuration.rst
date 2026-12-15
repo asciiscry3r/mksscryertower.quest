@@ -328,6 +328,8 @@ repo: https://github.com/asciiscry3r/simple-entropy-feeder
 
     sudo pacman -S tpm2-tools
 
+    yay -S jitterentropy-rngd
+
     yay -S twuewand-git
 
     Or
@@ -401,6 +403,8 @@ Enable and start:
     sudo systemctl enable simpleentropyfeeder.service
     sudo systemctl start simpleentropyfeeder.timer
     sudo systemctl enable simpleentropyfeeder.timer
+    sudo systemctl enable jitterentropy.service
+    sudo systemctl start jitterentropy.service
 
 
 Simple stateful firewall with opensnitch
