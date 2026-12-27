@@ -14,7 +14,7 @@ With time I get a necessity to make a better signal for power supply, because of
 
 Result on scheme:
 
-.. image:: images/photo_2026-12-03_02-02-28.jpg
+.. image:: images/img-2026-12-27-195029.png
            :align: left
 
 Result in life:

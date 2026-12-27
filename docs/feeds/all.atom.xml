@@ -84,7 +84,7 @@ pacman -Syyu
 </summary><content type="html">&lt;hr class="docutils" /&gt;
 &lt;p&gt;With time I get a necessity to make a better signal for power supply, because of &amp;quot;harmonics users&amp;quot;, different kind of &amp;quot;protection&amp;quot;, I`m IDK who make a continuous phase signal like at images about waveform with fault ground issue, because of this I decide to research this question, my ideas about filter design start their way from point about impedance for LF at power lines and circuits for creating that, and I found beautiful blog about professional power grids and their development. That people propose to use a filter with 3 orders, its very simple can be integrated in my current HF filter, I use this just with Y capacitors in past, its a problem, and he modulated by a signal on the neutral wire that generated somewhere outside. That must be resolved too. As I find, world and businesses already have a solutions for this problems&lt;/p&gt;
 &lt;p&gt;Result on scheme:&lt;/p&gt;
-&lt;img alt="" class="align-left" src="images/photo_2026-12-03_02-02-28.jpg" /&gt;
+&lt;img alt="" class="align-left" src="images/img-2026-12-27-195029.png" /&gt;
 &lt;p&gt;Result in life:&lt;/p&gt;
 &lt;img alt="" class="align-left" src="images/2026-12-02-20-35-51-045.jpg" /&gt;
 &lt;img alt="" class="align-left" src="images/2026-12-02-20-35-57-032.jpg" /&gt;
